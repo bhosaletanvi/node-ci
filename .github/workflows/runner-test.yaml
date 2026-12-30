@@ -1,4 +1,3 @@
-
 name: Runner Test
 
 on:
@@ -6,8 +5,8 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Check Runner
-        run: echo "GitHub runner is working!"
+        run: echo "Runner is working!"
